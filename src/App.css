@@ -1,0 +1,13 @@
+.main {
+  display: flex;
+  background: transparent;
+  min-height: calc(100vh - 56px);
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+}
